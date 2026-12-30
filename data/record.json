@@ -2,26 +2,26 @@
   "commits": [
     {
       "repo": "focusflow",
-      "date": "2026-12-27",
-      "message": "Merge branch 'docs/status-refresh'"
-    },
-    {
-      "repo": "focusflow",
-      "date": "2026-12-27",
-      "message": "Merge branch 'chore/staging'"
-    },
-    {
-      "repo": "focusflow",
-      "date": "2026-12-27",
+      "date": "2026-12-29",
       "message": "docs: refresh test report"
     },
     {
       "repo": "focusflow",
+      "date": "2026-12-29",
+      "message": "Merge branch 'fix/flaky-pipeline'"
+    },
+    {
+      "repo": "focusflow",
+      "date": "2026-12-29",
+      "message": "test: read the deck only after its job has ended"
+    },
+    {
+      "repo": "focusflow",
       "date": "2026-12-27",
-      "message": "docs: list the production settings and staging steps"
+      "message": "Merge branch 'docs/status-refresh'"
     }
   ],
-  "refreshed": "2026-12-29",
+  "refreshed": "2026-12-30",
   "codeforces": {
     "rating": 844,
     "max_rating": 844,
@@ -37,8 +37,9 @@
     ]
   },
   "days": {
+    "2026-12-29": 3,
     "2026-12-27": 94,
-    "2026-12-25": 16,
+    "2026-12-25": 13,
     "2026-12-13": 3,
     "2026-11-06": 1,
     "2026-10-24": 2
