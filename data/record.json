@@ -2,26 +2,26 @@
   "commits": [
     {
       "repo": "focusflow",
-      "date": "2026-12-29",
-      "message": "docs: refresh test report"
+      "date": "2027-01-01",
+      "message": "Merge the new design, answer analysis and public pages"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-29",
-      "message": "Merge branch 'fix/flaky-pipeline'"
+      "date": "2027-01-01",
+      "message": "landing: state the problem, and say where notes go"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-29",
-      "message": "test: read the deck only after its job has ended"
+      "date": "2027-01-01",
+      "message": "sign-up: ask for 18 or over, and offer the open exams"
     },
     {
       "repo": "focusflow",
-      "date": "2026-12-27",
-      "message": "Merge branch 'docs/status-refresh'"
+      "date": "2027-01-01",
+      "message": "pages: add terms, about and help"
     }
   ],
-  "refreshed": "2027-01-01",
+  "refreshed": "2027-01-02",
   "codeforces": {
     "rating": 844,
     "max_rating": 844,
@@ -37,9 +37,12 @@
     ]
   },
   "days": {
-    "2026-12-29": 3,
-    "2026-12-27": 94,
-    "2026-12-25": 13,
+    "2027-01-01": 17,
+    "2026-12-31": 10,
+    "2026-12-30": 18,
+    "2026-12-29": 11,
+    "2026-12-27": 44,
+    "2026-12-25": 10,
     "2026-12-13": 3,
     "2026-11-06": 1,
     "2026-10-24": 2
